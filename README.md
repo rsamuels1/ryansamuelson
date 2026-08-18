@@ -2,6 +2,8 @@
 
 🌲 Pacific Northwest | 🏗️ Data-Driven Builder | 🤝 Community Impact Focused | 🏒 Athlete
 
+## Tech I’ve worked with
+
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff)
 ![Ollama](https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000)
@@ -34,14 +36,15 @@
 
 ## What I'm up to
 
-**Currently:** Freelance Product Engineer. Working with small businesses. Building a PWHL Fantasy Sport app.
+**Currently:** Freelance Product Engineer. Working with small businesses.
 
 **Always:** Fast learning, shipping things that matter, and opening doors for people who deserve them.
 
 ## Some things I've built (or are building)
 
 - ![](https://img.shields.io/badge/shipped-brightgreen) **[Queer Sports DB](https://sports.dykedb.org)** - A database for queer athletes to find sports leagues to play in ⚽️
--  ![](https://img.shields.io/badge/shipped-brightgreen) **[Pool Table Ranking App](https://pool.dykedb.org)** - Find and review pool tables in your area, built for Dyke Pool PDX (a community pool meetup) 🎱  
+-  ![](https://img.shields.io/badge/shipped-brightgreen) **[Pool Table Ranking App](https://pool.dykedb.org)** - Find and review pool tables in your area, built for Dyke Pool PDX (a community pool meetup) 🎱
+- ![](https://img.shields.io/badge/building-blue) **[StreamGuide - An Episode Tracker](https://www.github.com/rsamuels1/episode)** 
 - ![](https://img.shields.io/badge/building-blue) **[PWHL GM - Fantasy Sports App](https://www.github.com/rsamuels1/pwhl-fantasy)** - Create leagues, draft real players, set lineups, and compete in weekly head-to-head matchups scored from real stats or historical seasons 🏒   
 - ![](https://img.shields.io/badge/planning-purple) **Data Warehouse & Reporting Service** - An easy-to-use service for data warehousing and reporting for a small marketing agency 📊  
 
