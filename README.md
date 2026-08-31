@@ -1,77 +1,108 @@
-## Hi, I'm Ryan 👋
-Product leader and hands-on builder in Portland, OR.
+# Hi, I’m Ryan 👋
 
-I spent 10+ years building products, analytics systems, and growth experiences at Nike, Prime Video, Galvanize, Redfin, and startups. Today I work independently, using data and AI-assisted development to go from customer problem → hypothesis → working product quickly.
+I’m a **product leader and hands\-on builder** based in Portland, Oregon\.
 
-## Tech I’ve worked with
+I’ve spent 10\+ years building products, analytics systems, and growth
+experiences across startups and companies including **Nike, Prime Video,**
+**Galvanize, and Redfin**\. Today I work independently, using data,
+customer insight, experimentation, and AI\-assisted development to move
+quickly from **problem → hypothesis → working product**\.
 
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff)
-![Ollama](https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![ETL](https://custom-icon-badges.demolab.com/badge/ETL-9370DB?logo=etl-logo&logoColor=fff)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)
-![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=fff)
-![Tableau](https://custom-icon-badges.demolab.com/badge/Tableau-0176D3?logo=tableau&logoColor=fff)
-![Kibana](https://img.shields.io/badge/Kibana-005571?logo=kibana&logoColor=fff)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%2321759B.svg?logo=wordpress&logoColor=white)
-![Squarespace](https://img.shields.io/badge/Squarespace-000000?logo=squarespace&logoColor=fff)
-![Jekyll](https://img.shields.io/badge/Jekyll-C00?logo=jekyll&logoColor=fff)
-![Wix](https://img.shields.io/badge/Wix-%23000000.svg?logo=wix&logoColor=white)
-![Canva](https://custom-icon-badges.demolab.com/badge/Canva-%2300C4CC.svg?&logo=canva&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff)
-![Slack](https://custom-icon-badges.demolab.com/badge/Slack-4A154B?logo=slack&logoColor=fff)
-![Ghostty](https://custom-icon-badges.demolab.com/badge/Ghostty-0000ff?logo=ghostty_term)
-![iTerm2](https://img.shields.io/badge/iTerm2-000000?logo=iterm2&logoColor=fff)
+I’m especially interested in the messy space between *“we know something*
+*isn’t working”* and *“here’s what we should build next\.”*
 
-## What I'm up to
+## What I build
 
-**Currently:** Freelance Product Engineer. Working with small businesses.
+### 🏒 PWHL GM
 
-**Always:** Fast learning, shipping things that matter, and opening doors for people who deserve them.
+A fantasy hockey product built around real player data, leagues,
+lineups, and persistent history\.
 
-## Some things I've built (or are building)
+**Product focus:** retention mechanics, league identity, historical
+continuity, onboarding, and making complex sports data approachable\.
 
-- ![](https://img.shields.io/badge/shipped-brightgreen) **[Queer Sports DB](https://sports.dykedb.org)** - A database for queer athletes to find sports leagues to play in ⚽️
--  ![](https://img.shields.io/badge/shipped-brightgreen) **[Pool Table Ranking App](https://pool.dykedb.org)** - Find and review pool tables in your area, built for Dyke Pool PDX (a community pool meetup) 🎱
-- ![](https://img.shields.io/badge/building-blue) **[StreamGuide - An Episode Tracker](https://www.github.com/rsamuels1/episode)** 
-- ![](https://img.shields.io/badge/building-blue) **[PWHL GM - Fantasy Sports App](https://www.github.com/rsamuels1/pwhl-fantasy)** - Create leagues, draft real players, set lineups, and compete in weekly head-to-head matchups scored from real stats or historical seasons 🏒   
-- ![](https://img.shields.io/badge/planning-purple) **Data Warehouse & Reporting Service** - An easy-to-use service for data warehousing and reporting for a small marketing agency 📊  
+### 🏳️‍🌈 Queer Sports DB
 
-## My tech journey
+A discovery product designed to help queer athletes find inclusive
+sports leagues and communities\.
 
-- **Independent Product Engineer** (2024-Present): Building PWHL GM, a persistent fantasy hockey platform focused on league storytelling, historical continuity, and retention mechanics
-- **Nike** (2020–2024): Lead Product Manager on global supply chain analytics
-- **Amazon Prime Video** (2017–2020): Analytics Manager building solutions for operators and content partners
-- **Galvanize** (2015–2017): Director of Analytics leading team & owning data infrastructure and company analytics
-- **Redfin** (2013–2015): Data Analyst & Digital Marketing Specialist
-- **NinjaThat** (2011-2013): Co-founder and DreamIt Ventures tech accelerator participant
-- **Freelance** (2007-2013): Got my first tech-related job at 17 rolling out custom FB Fan Pages for local businesses and building custom MS Access Databases for a manufacturing facility
+**Product focus:** discovery, community, structured data, and making
+fragmented information easier to find and use\.
 
-## Community work that matters to me
+### 🎱 Pool Table Ranking
 
-- **SneakerBloc** (2020–2022) — Founded a mutual aid initiative distributing 200+ sneakers and boots to unhoused community members
-- **Disaster Relief** (Nov 2024) — Spent a month in Western North Carolina helping 8 families rebuild homes after Hurricane Helene
-- **Pipeline Program** (2018–2020) — Designed and taught at NCCU (HBCU) to help first-gen students launch tech careers; every semester, on my own time, because opening doors matters)
+A community\-powered local discovery app for finding and reviewing pool
+tables around Portland\.
 
+**Product focus:** local search, ratings, community\-generated
+information, and lightweight consumer UX\.
 
-## Let's connect
+### 📺 StreamGuide
 
-📧 [ryansamuelson@proton.me](mailto:ryansamuelson@proton.me)  
-💼 [LinkedIn](https://linkedin.com/in/ryansamuelson18)  
-🐙 Check out my repos below
+A consumer product for keeping track of shows and episodes across an
+increasingly fragmented streaming landscape\.
+
+**Product focus:** information architecture, discovery, tracking, and
+simplifying a common consumer problem\.
+
+### 📈 Client Growth & Data Products
+
+I also build products and systems for small businesses across
+hospitality, tourism, outdoor recreation, and other service industries\.
+
+That work ranges from customer\-funnel analysis and conversion strategy
+to data pipelines, reporting products, targeting, and operational tools\.
+I typically own the work end\-to\-end: understanding the problem, defining
+what matters, building the solution, and iterating with users\.
+
+## How I work
+
+- **Start with the customer problem\.** Data is most useful when it
+  helps explain what people are actually doing and why\.
+- **Make the hypothesis testable\.** I like turning ambiguity into
+  something we can measure, prototype, or put in front of a user\.
+- **Build close to the problem\.** I use AI\-assisted development
+  heavily and prefer working prototypes over long handoffs whenever
+  possible\.
+- **Measure what matters\.** My background in analytics means
+  instrumentation, experimentation, and success metrics are part of
+  product development—not an afterthought\.
+- **Stay curious\.** I’m happiest working on problems where the answer
+  isn’t obvious yet\.
+
+## Background
+
+My career has moved between **product, growth, analytics, engineering,**
+**and operations** rather than staying neatly inside one function\.
+
+Along the way I’ve:
+
+- Owned global product roadmaps at **Nike**
+- Built self\-serve products and led cross\-functional teams at **Prime**
+  **Video**
+- Built the analytics and experimentation foundation at **Galvanize**
+  and stepped into a **Growth Product Manager** role
+- Worked across acquisition, customer segmentation, lifecycle
+  measurement, and experimentation at **Redfin**
+- Built products and growth systems end\-to\-end as an independent
+  consultant
+
+That mix is intentional\. I like being the person who can understand the
+customer, interrogate the data, talk to engineering, make the product
+decision, and—when useful—build enough of the solution to learn
+something\.
+
+## Tools & interests
+
+I work across product strategy, analytics, data engineering,
+experimentation, and AI\-assisted software development\. The exact tools
+change; the way I approach problems doesn’t\.
+
+Outside of work, a lot of what I build comes from things I genuinely
+care about: **sports, queer community, local discovery, and making**
+**useful information easier for people to access\.**
 
 ---
 
-*Builder. Problem-solver. The friend who shows up. Always learning.*
+**Builder\. Product thinker\. Data nerd\. The friend who shows up\. Always**
+**learning\.**
