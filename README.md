@@ -1,58 +1,86 @@
 # Hi, I'm Ryan 👋
 
-I'm a **product leader and hands-on builder** based in Portland, Oregon.
+I'm a product leader and hands-on builder in Portland, Oregon.
 
-I've spent 10+ years building products, analytics systems, and growth experiences across startups and companies including **Nike, Prime Video, Galvanize, and Redfin**. Today I work independently, using data, customer insight, experimentation, and AI-assisted development to move quickly from **problem → hypothesis → working product**.
+I've spent 10+ years working across product, growth, analytics, experimentation, and technical systems at companies including Nike, Prime Video, Galvanize, and Redfin.
 
-I’m especially interested in the messy space between *“we know something isn’t working”* and *“here’s what we should build next.”*
+I like messy problems: understanding what customers are trying to do, finding where they're getting stuck, and turning that into something we can build, test, and learn from.
 
-## Things I've Built
+## 💼 Product & Growth Case Studies
 
-### 🏒 PWHL GM
-Fantasy hockey for the PWHL, built around real player data, persistent leagues, lineups, and season history.
+Most of my professional work has lived inside proprietary environments, so I've documented the problems, decisions, experiments, and product thinking behind selected work instead.
 
-**Focus:** retention, league identity, historical continuity, onboarding, and making complex sports data approachable.
+### [Product & Growth Case Studies](https://github.com/rsamuels1/product-case-studies)
 
-### 🏳️‍🌈 Queer Sports DB
-A discovery product helping queer athletes find inclusive sports leagues, teams, and communities.
+Five case studies spanning growth, conversion, experimentation, self-service products, ecommerce, and zero-to-one growth:
 
-**Focus:** discovery, community, structured data, and making fragmented information easier to find.
+- **Galvanize** — Redesigning a complex customer journey for conversion
+- **Campfire** — Finding the growth levers in an ecommerce funnel
+- **Prime Video** — Turning operational complexity into self-service products
+- **TomboyX** — Diagnosing and rebuilding an ecommerce conversion experience
+- **Seattle Majestics** — Building a growth engine with almost no resources
 
-### 🎱 Pool Table Ranking
+[Explore the case studies →](https://github.com/rsamuels1/product-case-studies)
+
+## 🛠 Things I've Built
+
+### [PWHL GM](https://github.com/rsamuels1/pwhl-fantasy)
+
+A fantasy hockey platform built specifically for the PWHL, with real player data, persistent leagues, live drafts, lineups, scoring, and season history.
+
+I built it because the league didn't have the fantasy experience I wanted to use.
+
+### [Queer Sports DB](https://github.com/rsamuels1/dykesportsdb)
+
+A community-driven directory for finding queer and inclusive sports leagues, teams, tournaments, and communities.
+
+Built around structured discovery, community submissions, moderation, and making information that is often scattered across social media easier to find.
+
+### [Pool Table Ranking](https://github.com/rsamuels1/dykepooldb)
+
 A community-powered local discovery app for finding, reviewing, and ranking pool tables around Portland.
 
-**Focus:** local discovery, ratings, community-generated information, and lightweight consumer UX.
+Users can contribute venues, ratings, prices, table counts, accessibility information, photos, and other details, with a moderation workflow behind the scenes.
 
-### 📺 StreamGuide
-A personal streaming companion for tracking shows, episodes, and what to watch next.
+### [StreamGuide](https://github.com/rsamuels1/episode)
 
-**Focus:** information architecture, discovery, tracking, and simplifying a common consumer problem.
+A personal streaming companion for tracking shows, episodes, and what to watch next across streaming services.
+
+Built around a problem I kept having myself: remembering what I was watching, where I was watching it, and what episode came next.
 
 ## How I Work
 
-**Start with the customer problem.** Data is most useful when it helps explain what people are actually doing and why.
+I tend to work across the boundaries between product, growth, analytics, engineering, and operations.
 
-**Make the hypothesis testable.** Turn ambiguity into something we can measure, prototype, or put in front of a user.
+My process is usually:
 
-**Build close to the problem.** I use AI-assisted development heavily and prefer working prototypes over long handoffs whenever possible.
+**Understand the problem → find the signal → form a hypothesis → build or change something → measure what happens → iterate.**
 
-**Measure what matters.** Instrumentation, experimentation, and success metrics are part of product development—not an afterthought.
+I'm comfortable moving between customer research, funnel analysis, product strategy, experimentation, data, and hands-on prototyping.
+
+These days I use AI-assisted development heavily to shorten the distance between an idea and something real enough to test.
 
 ## Where I've Done It
 
-**Nike** — Global product roadmaps and supply-chain analytics products
+**Nike** — Global product roadmaps and analytics products  
+**Prime Video** — Self-service products and technical product leadership  
+**Galvanize** — Growth product, experimentation, conversion, and analytics  
+**Redfin** — Acquisition, segmentation, lifecycle measurement, and experimentation  
+**Independent** — Product, growth, analytics, and AI-assisted building
 
-**Prime Video** — Self-serve products and cross-functional product leadership
+## What I'm Interested In
 
-**Galvanize** — Growth product management, funnel optimization, analytics infrastructure, and experimentation
+I'm especially interested in problems involving:
 
-**Redfin** — Acquisition, customer segmentation, lifecycle measurement, and experimentation
+- Growth and conversion
+- Customer journeys and behavior
+- Experimentation
+- Self-service products
+- Product analytics
+- AI-native product development
+- Products that turn messy information into something useful
 
-**Independent** — End-to-end product, growth, data, and AI-assisted development
-
-My career has moved between **product, growth, analytics, engineering, and operations** rather than staying neatly inside one function. That's intentional.
-
-I like being the person who can understand the customer, interrogate the data, talk to engineering, make the product decision, and—when useful—build enough of the solution to learn something.
+I like roles where the boundaries between **figuring out what to build** and **actually building it** aren't especially rigid.
 
 ---
 
