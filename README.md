@@ -1,108 +1,59 @@
-# Hi, I’m Ryan 👋
+# Hi, I'm Ryan 👋
 
-I’m a **product leader and hands\-on builder** based in Portland, Oregon\.
+I'm a **product leader and hands-on builder** based in Portland, Oregon.
 
-I’ve spent 10\+ years building products, analytics systems, and growth
-experiences across startups and companies including **Nike, Prime Video,**
-**Galvanize, and Redfin**\. Today I work independently, using data,
-customer insight, experimentation, and AI\-assisted development to move
-quickly from **problem → hypothesis → working product**\.
+I've spent 10+ years building products, analytics systems, and growth experiences across startups and companies including **Nike, Prime Video, Galvanize, and Redfin**. Today I work independently, using data, customer insight, experimentation, and AI-assisted development to move quickly from **problem → hypothesis → working product**.
 
-I’m especially interested in the messy space between *“we know something*
-*isn’t working”* and *“here’s what we should build next\.”*
+I’m especially interested in the messy space between *“we know something isn’t working”* and *“here’s what we should build next.”*
 
-## What I build
+## Things I've Built
 
 ### 🏒 PWHL GM
+Fantasy hockey for the PWHL, built around real player data, persistent leagues, lineups, and season history.
 
-A fantasy hockey product built around real player data, leagues,
-lineups, and persistent history\.
-
-**Product focus:** retention mechanics, league identity, historical
-continuity, onboarding, and making complex sports data approachable\.
+**Focus:** retention, league identity, historical continuity, onboarding, and making complex sports data approachable.
 
 ### 🏳️‍🌈 Queer Sports DB
+A discovery product helping queer athletes find inclusive sports leagues, teams, and communities.
 
-A discovery product designed to help queer athletes find inclusive
-sports leagues and communities\.
-
-**Product focus:** discovery, community, structured data, and making
-fragmented information easier to find and use\.
+**Focus:** discovery, community, structured data, and making fragmented information easier to find.
 
 ### 🎱 Pool Table Ranking
+A community-powered local discovery app for finding, reviewing, and ranking pool tables around Portland.
 
-A community\-powered local discovery app for finding and reviewing pool
-tables around Portland\.
-
-**Product focus:** local search, ratings, community\-generated
-information, and lightweight consumer UX\.
+**Focus:** local discovery, ratings, community-generated information, and lightweight consumer UX.
 
 ### 📺 StreamGuide
+A personal streaming companion for tracking shows, episodes, and what to watch next.
 
-A consumer product for keeping track of shows and episodes across an
-increasingly fragmented streaming landscape\.
+**Focus:** information architecture, discovery, tracking, and simplifying a common consumer problem.
 
-**Product focus:** information architecture, discovery, tracking, and
-simplifying a common consumer problem\.
+## How I Work
 
-### 📈 Client Growth & Data Products
+**Start with the customer problem.** Data is most useful when it helps explain what people are actually doing and why.
 
-I also build products and systems for small businesses across
-hospitality, tourism, outdoor recreation, and other service industries\.
+**Make the hypothesis testable.** Turn ambiguity into something we can measure, prototype, or put in front of a user.
 
-That work ranges from customer\-funnel analysis and conversion strategy
-to data pipelines, reporting products, targeting, and operational tools\.
-I typically own the work end\-to\-end: understanding the problem, defining
-what matters, building the solution, and iterating with users\.
+**Build close to the problem.** I use AI-assisted development heavily and prefer working prototypes over long handoffs whenever possible.
 
-## How I work
+**Measure what matters.** Instrumentation, experimentation, and success metrics are part of product development—not an afterthought.
 
-- **Start with the customer problem\.** Data is most useful when it
-  helps explain what people are actually doing and why\.
-- **Make the hypothesis testable\.** I like turning ambiguity into
-  something we can measure, prototype, or put in front of a user\.
-- **Build close to the problem\.** I use AI\-assisted development
-  heavily and prefer working prototypes over long handoffs whenever
-  possible\.
-- **Measure what matters\.** My background in analytics means
-  instrumentation, experimentation, and success metrics are part of
-  product development—not an afterthought\.
-- **Stay curious\.** I’m happiest working on problems where the answer
-  isn’t obvious yet\.
+## Where I've Done It
 
-## Background
+**Nike** — Global product roadmaps and supply-chain analytics products
 
-My career has moved between **product, growth, analytics, engineering,**
-**and operations** rather than staying neatly inside one function\.
+**Prime Video** — Self-serve products and cross-functional product leadership
 
-Along the way I’ve:
+**Galvanize** — Growth product management, funnel optimization, analytics infrastructure, and experimentation
 
-- Owned global product roadmaps at **Nike**
-- Built self\-serve products and led cross\-functional teams at **Prime**
-  **Video**
-- Built the analytics and experimentation foundation at **Galvanize**
-  and stepped into a **Growth Product Manager** role
-- Worked across acquisition, customer segmentation, lifecycle
-  measurement, and experimentation at **Redfin**
-- Built products and growth systems end\-to\-end as an independent
-  consultant
+**Redfin** — Acquisition, customer segmentation, lifecycle measurement, and experimentation
 
-That mix is intentional\. I like being the person who can understand the
-customer, interrogate the data, talk to engineering, make the product
-decision, and—when useful—build enough of the solution to learn
-something\.
+**Independent** — End-to-end product, growth, data, and AI-assisted development
 
-## Tools & interests
+My career has moved between **product, growth, analytics, engineering, and operations** rather than staying neatly inside one function. That's intentional.
 
-I work across product strategy, analytics, data engineering,
-experimentation, and AI\-assisted software development\. The exact tools
-change; the way I approach problems doesn’t\.
-
-Outside of work, a lot of what I build comes from things I genuinely
-care about: **sports, queer community, local discovery, and making**
-**useful information easier for people to access\.**
+I like being the person who can understand the customer, interrogate the data, talk to engineering, make the product decision, and—when useful—build enough of the solution to learn something.
 
 ---
 
-**Builder\. Product thinker\. Data nerd\. The friend who shows up\. Always**
-**learning\.**
+**Builder. Product thinker. Data nerd. The friend who shows up. Always learning.**
