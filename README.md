@@ -1,6 +1,7 @@
 ## Hi, I'm Ryan 👋
+Product leader and hands-on builder in Portland, OR.
 
-🌲 Pacific Northwest | 🏗️ Data-Driven Builder | 🤝 Community Impact Focused | 🏒 Athlete
+I spent 10+ years building products, analytics systems, and growth experiences at Nike, Prime Video, Galvanize, Redfin, and startups. Today I work independently, using data and AI-assisted development to go from customer problem → hypothesis → working product quickly.
 
 ## Tech I’ve worked with
 
